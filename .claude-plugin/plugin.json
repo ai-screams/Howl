@@ -1,6 +1,6 @@
 {
   "name": "howl",
-  "version": "1.11.0",
+  "version": "1.11.1",
   "description": "Your AI screams — Howl listens. Blazing-fast Go statusline HUD with adaptive layouts and per-metric control.",
   "author": {
     "name": "AiScream"
